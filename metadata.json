@@ -1,0 +1,5 @@
+{
+  "name": "ACTA ERP",
+  "description": "A centralized control panel for managing Reddit accounts, tracking ban status, monitoring posting activity, and automating warmup strategies using AI.",
+  "requestFramePermissions": []
+}
